@@ -1,0 +1,11 @@
+# dataset (downloaded from Kaggle, not versioned)
+data/
+
+# trained weights
+*.pth
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
