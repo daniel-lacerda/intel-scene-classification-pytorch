@@ -13,7 +13,7 @@ Classify landscape photos into 6 categories — `buildings`, `forest`, `glacier`
 [Intel Image Classification](https://www.kaggle.com/datasets/puneet6060/intel-image-classification) (Kaggle), 150×150 photos resized to 128×128. The data is **not versioned** in this repo. To reproduce:
 
 1. Download the dataset from Kaggle (`puneet6060/intel-image-classification`).
-2. Arrange it as `data/intel-image-classification/{train,val,test}/<class>/*.jpg`: use `seg_test` as `test`, and carve a small validation holdout out of `seg_train` (the recorded run used 13,335 training images, a ~700-image validation split for model selection, and the official 3,000-image test set).
+2. Arrange it as `data/intel-image-classification/{train,val,test}/<class>/*.jpg`: use `seg_test` as `test`, and carve a small validation holdout out of `seg_train` (the recorded run trained on 13,335 of seg_train's 14,034 images, holding out the remaining 699 for model selection, and used the official 3,000-image test set).
 
 ## Method
 

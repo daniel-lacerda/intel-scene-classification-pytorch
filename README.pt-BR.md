@@ -13,7 +13,7 @@ Classificar fotos de paisagens em 6 categorias — `buildings`, `forest`, `glaci
 [Intel Image Classification](https://www.kaggle.com/datasets/puneet6060/intel-image-classification) (Kaggle), fotos 150×150 redimensionadas para 128×128. Os dados **não são versionados** neste repositório. Para reproduzir:
 
 1. Baixe o dataset do Kaggle (`puneet6060/intel-image-classification`).
-2. Organize como `data/intel-image-classification/{train,val,test}/<classe>/*.jpg`: use `seg_test` como `test` e separe um pequeno holdout de validação do `seg_train` (a execução registrada usou 13.335 imagens de treino, um split de validação de ~700 imagens para seleção de modelo e o conjunto de teste oficial de 3.000 imagens).
+2. Organize como `data/intel-image-classification/{train,val,test}/<classe>/*.jpg`: use `seg_test` como `test` e separe um pequeno holdout de validação do `seg_train` (a execução registrada treinou com 13.335 das 14.034 imagens do seg_train, reservando as 699 restantes para seleção de modelo, e usou o conjunto de teste oficial de 3.000 imagens).
 
 ## Método
 
